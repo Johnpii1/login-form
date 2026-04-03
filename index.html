@@ -53,9 +53,10 @@ btns.addEventListener("click", (e) => {
     if (names === "" || passwords === "") {
         errorMessage.textContent = "Fill in all fields";
         errorMessage.style.color = "red";
-    }else if (names !== " pass" || passwords !== "") {
+    }else if (names !== "pass" || passwords !== "pass") {
         errorMessage.textContent = "sueccess!"
         errorMessage.style.color = "green";
+       window.location.replace("next.html");
     }
 });
 </script>

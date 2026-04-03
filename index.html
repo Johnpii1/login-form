@@ -10,7 +10,55 @@
    <div class="flex justify-center p-4 items-center h-screen">
 <div class="border border-black w-[90%] max-w-[700px] h-auto py-1 rounded-lg">
 
+    <div class="flex flex-col gap-10 px-2">
+        <p id="errorMessage" class="text-red-400 text-center mt-4"></p>
+
+    <label class="flex flex-row gap-3 items-center" for="name">
+    <h3>Name:</h3>
+    <input 
+    id="name"
+    type="text"
+    class="border-b border-gray-500 outline-none mb-4 text-red-500"
+    >
+</label>
+
+ <label class="flex flex-row gap-3 items-center" for="password">
+    <h3>password:</h3>
+    <input 
+    id="password"
+    type="password"
+    class="border-b border-gray-500 outline-none mb-4 text-red-500"
+    >
+</label>
+</div>
+
+<div id="btns" class="flex justify-center items-center py-1">
+<button class="border border-black p-1 rounded-lg" type="submit">Submit</button>
+
+
+</div>
 </div>
    </div>
+
+   <script>
+const btns = document.getElementById("btns");
+const errorMessage = document.getElementById("errorMessage");
+
+btns.addEventListener("click", (e) => {
+    e.preventDefault();
+
+    const names = document.getElementById("name").value;
+    const passwords = document.getElementById("password").value;
+
+    if (names === "" || passwords === "") {
+        errorMessage.textContent = "Fill in all fields";
+        errorMessage.style.color = "red";
+    }else if (names !== " pass" || passwords !== "") {
+        errorMessage.textContent = "sueccess!"
+        errorMessage.style.color = "green";
+    }
+});
+</script>
+
 </body>
 </html>

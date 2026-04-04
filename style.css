@@ -1,0 +1,18 @@
+.animate {
+    background: linear-gradient(246deg, rgba(255, 255, 0, 0.538), rgba(255, 0, 0, 0.555), black);
+    border-radius: 12px;
+    background-size: 300% ;
+    animation: borderMove 6s linear infinite;
+}
+
+@keyframes borderMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
